@@ -1,1 +1,5 @@
-asdasd
+El uso de herramientas como lo es **Qt Designer** facilita el diseño de una interfaz gráfica, reduciendo el tiempo de desarrollo y pudiendo utilizar todos esos esfuerzos en la lógica del programa. Que en conjunto con PyQt5 aseguró una ejecución eficiente y fluida del programa.
+
+Así mismo, se demostró la eficiencia de la Raspberry Pi 4 para la ejecución de aplicaciones con interfaz gráfica sin errores en las entras o salidas de la información, lo que abre la posibilidad de generar software más complejo y que pueda trabajar en conjunto con librerías como lo es PyQt5.
+
+Por último, en nuestro sistema se cumplió con éxito el objetivo la creación un archivo de texto y su análisis respecto a su contenido de vocales y consonantes. Aun así, se encuentran áreas de mejoras como el permitir analizar archivos de texto ya existentes, la posibilidad de analizar en conjunto varios archivos, o la posibilidad de contar otro tipo de caracteres especiales.
