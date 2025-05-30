@@ -6,6 +6,7 @@ La aplicación cumple con todas las expectativas, permitiendo un conteo preciso 
 
 # Condiciones del experimento
 - Se probó archivos con diferentes tamaños y líneas en los archivos generados, variando la cantidad de vocales y consonantes, verificándose el conteo de forma manualmente para comprobar la precisión del análisis.
+- Se uso el estándar de codificación UTF-8 (Unicode Transformation Format - 8 bits) el cual permite representar todos los caracteres y símbolos de los diferentes idiomas del mundo.
 
 ## Interfaz gráfica (GUI)
 ![image](https://github.com/user-attachments/assets/14d81813-f6fe-4f88-818a-2250aacd617b)
